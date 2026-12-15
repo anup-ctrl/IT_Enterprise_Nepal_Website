@@ -3,80 +3,115 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="IT Enterprise Nepal provides website development, CCTV installation, networking, computer support and IT solutions in Nepal.">
-  <meta name="theme-color" content="#102b52">
-  <title>IT Enterprise Nepal | IT Solutions & Services</title>
+  <meta name="description" content="IT Enterprise Nepal - shop IT products, discover used devices, and book IT support and security services.">
+  <title>IT Enterprise Nepal | IT Marketplace & Support</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="topbar"><div class="container topbar-inner"><span>Reliable technology. Practical solutions.</span><span>Serving homes & businesses across Nepal</span></div></div>
-  <header class="site-header">
-    <div class="container nav-wrap">
-      <a class="brand" href="#home" aria-label="IT Enterprise Nepal home">
-        <span class="brand-mark">IT<span>E</span></span>
-        <span class="brand-copy"><strong>IT ENTERPRISE</strong><small>NEPAL</small></span>
-      </a>
-      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-      <nav class="nav" aria-label="Main navigation">
-        <a href="#home">Home</a><a href="#about">About Us</a><a href="#services">Services</a><a href="#why-us">Why Choose Us</a><a href="#contact" class="nav-cta">Contact Us</a>
-      </nav>
-    </div>
+  <div class="announcement">IT products · Used devices · CCTV & security · Professional IT support</div>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="IT Enterprise Nepal home">
+      <span class="brand-icon">IT<span>•</span></span>
+      <span><b>IT ENTERPRISE</b><small>NEPAL</small></span>
+    </a>
+    <form class="search" id="searchForm" role="search">
+      <select id="categorySelect" aria-label="Search category">
+        <option value="all">All categories</option>
+        <option value="Computers">Computers</option><option value="Networking">Networking</option>
+        <option value="CCTV">CCTV & Security</option><option value="Accessories">Accessories</option>
+        <option value="Used">Used products</option>
+      </select>
+      <input id="searchInput" type="search" placeholder="Search laptops, CCTV, routers..." aria-label="Search products">
+      <button aria-label="Search">⌕</button>
+    </form>
+    <nav class="header-links">
+      <a href="#services">IT Services</a><a href="#sell">Sell Used</a>
+      <button class="cart-button" id="cartButton">Cart <span id="cartCount">0</span></button>
+    </nav>
+    <button class="mobile-menu" id="mobileMenu" aria-label="Toggle menu">☰</button>
   </header>
 
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-grid"></div>
-      <div class="container hero-content">
-        <div class="hero-copy">
-          <div class="eyebrow"><span></span> YOUR TRUSTED IT PARTNER IN NEPAL</div>
-          <h1>Technology that<br><em>moves you forward.</em></h1>
-          <p>Smart, reliable and affordable IT solutions for businesses, institutions and individuals. From websites to security systems, we help you stay connected and confident.</p>
-          <div class="hero-actions"><a class="btn btn-primary" href="#services">Explore Our Services <span>→</span></a><a class="btn btn-outline" href="#contact">Talk to Our Team</a></div>
-          <div class="hero-proof"><div class="proof-icon">✓</div><span>Practical solutions <b>·</b> Dependable support <b>·</b> Customer-focused service</span></div>
-        </div>
-        <div class="hero-visual" aria-label="Technology illustration">
-          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-          <div class="visual-card main-card"><div class="screen-top"><i></i><i></i><i></i><span>ITEN / SOLUTIONS</span></div><div class="screen-body"><div class="screen-sidebar"><b></b><b></b><b></b><b></b></div><div class="screen-main"><div class="screen-line wide"></div><div class="screen-line"></div><div class="screen-chart"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="screen-row"><i></i><i></i><i></i></div></div></div></div>
-          <div class="float-tag tag-web"><span>⌘</span><div><b>Web solutions</b><small>Build your presence</small></div></div>
-          <div class="float-tag tag-secure"><span>◈</span><div><b>Smart security</b><small>Stay protected</small></div></div>
-          <div class="visual-glow"></div>
-        </div>
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR TECHNOLOGY PARTNER IN NEPAL</p>
+        <h1>Everything IT.<br><span>All in one place.</span></h1>
+        <p>Explore IT products, find quality pre-owned devices, and book trusted technicians for your home or business.</p>
+        <div class="hero-actions"><a class="btn primary" href="#products">Explore products <span>→</span></a><a class="btn secondary" href="#services">Book IT support</a></div>
+        <div class="hero-points"><span>✓ New & used products</span><span>✓ On-site & online support</span><span>✓ CCTV solutions</span></div>
       </div>
-      <div class="container hero-bottom"><span>WE MAKE TECHNOLOGY WORK FOR YOU</span><div></div><span>IT ENTERPRISE NEPAL</span></div>
+      <div class="hero-art" aria-label="Technology marketplace illustration">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="device laptop"><div class="screen"><div class="screen-logo">IT<span>•</span></div><b>SMART<br>TECHNOLOGY</b><small>IT ENTERPRISE NEPAL</small></div><div class="keyboard"></div></div>
+        <div class="device phone"><div class="phone-screen"><span>● ● ●</span><b>IT<br>SUPPORT</b><small>Anytime. Anywhere.</small></div></div>
+        <div class="float-chip chip-one">⌁ CCTV & Security</div><div class="float-chip chip-two">⚙ IT Services</div>
+      </div>
     </section>
 
-    <section class="trust-strip"><div class="container trust-inner"><div><strong>01</strong><span>Customer-first<br>approach</span></div><div><strong>02</strong><span>Practical, tailored<br>solutions</span></div><div><strong>03</strong><span>Clear communication<br>& support</span></div><div><strong>04</strong><span>Value-focused<br>service</span></div></div></section>
+    <section class="category-strip" aria-label="Shop by category">
+      <a href="#products" data-category="Computers"><span>▣</span><b>Computers</b><small>Laptops & desktops</small></a>
+      <a href="#products" data-category="Networking"><span>⌁</span><b>Networking</b><small>Routers & switches</small></a>
+      <a href="#products" data-category="CCTV"><span>◉</span><b>CCTV & Security</b><small>Camera & accessories</small></a>
+      <a href="#products" data-category="Accessories"><span>⌨</span><b>Accessories</b><small>Everyday essentials</small></a>
+      <a href="#used" data-category="Used"><span>↻</span><b>Used products</b><small>Buy & sell pre-owned</small></a>
+    </section>
 
-    <section class="section about-section" id="about"><div class="container about-grid">
-      <div class="section-art"><div class="art-block block-back"></div><div class="art-block block-front"><div class="art-symbol">IT<span>E</span></div><p>Connecting people<br>with technology.</p></div><div class="art-stamp">IT<br><b>NEPAL</b></div></div>
-      <div class="section-copy"><div class="eyebrow">WHO WE ARE</div><h2>Technology made<br><em>simple and useful.</em></h2><p>IT Enterprise Nepal is an IT services company focused on helping people and organizations use technology with confidence. We bring together digital services, infrastructure and technical support under one roof.</p><p>Whether you are starting a business, upgrading your systems or looking for dependable technical assistance, we aim to make the process straightforward.</p><a class="text-link" href="#contact">Get to know us <span>→</span></a></div>
-    </div></section>
-
-    <section class="section services-section" id="services"><div class="container">
-      <div class="section-heading"><div><div class="eyebrow">WHAT WE DO</div><h2>Our IT services</h2></div><p>Solutions designed to help your work run smoothly, securely and efficiently.</p></div>
-      <div class="service-grid">
-        <article class="service-card"><div class="service-icon">⌘</div><span class="service-no">01</span><h3>Website Development</h3><p>Professional, responsive websites that help your business build credibility and reach more customers.</p><a href="#contact">Discuss a website <span>↗</span></a></article>
-        <article class="service-card"><div class="service-icon">◉</div><span class="service-no">02</span><h3>CCTV & Security</h3><p>Security camera planning, installation and support to help monitor your home, office or business.</p><a href="#contact">Ask about CCTV <span>↗</span></a></article>
-        <article class="service-card"><div class="service-icon">⌁</div><span class="service-no">03</span><h3>Networking Solutions</h3><p>Network setup, Wi-Fi, routers, switches and connectivity solutions for reliable communication.</p><a href="#contact">Plan your network <span>↗</span></a></article>
-        <article class="service-card"><div class="service-icon">▣</div><span class="service-no">04</span><h3>Computer & Hardware</h3><p>Computer setup, troubleshooting, upgrades and hardware-related technical assistance.</p><a href="#contact">Get technical help <span>↗</span></a></article>
-        <article class="service-card"><div class="service-icon">⌘</div><span class="service-no">05</span><h3>Software & IT Support</h3><p>Software installation, system maintenance and practical support to keep your devices working.</p><a href="#contact">Request support <span>↗</span></a></article>
-        <article class="service-card service-card-dark"><div class="service-icon">✳</div><span class="service-no">06</span><h3>IT Consultancy</h3><p>Friendly guidance to help you choose the right technology for your needs and budget.</p><a href="#contact">Talk to an expert <span>↗</span></a></article>
+    <section class="section products-section" id="products">
+      <div class="section-heading"><div><p class="eyebrow">SHOP TECHNOLOGY</p><h2>Explore our marketplace</h2><p class="muted">Browse sample listings. Contact us to confirm availability and final prices.</p></div><a href="#contact" class="text-link">Need help choosing? Talk to us →</a></div>
+      <div class="filter-row">
+        <div class="filter-pills" id="filterPills">
+          <button class="active" data-filter="all">All products</button><button data-filter="Computers">Computers</button><button data-filter="Networking">Networking</button><button data-filter="CCTV">CCTV</button><button data-filter="Accessories">Accessories</button>
+        </div>
+        <span id="resultCount" class="muted small"></span>
       </div>
-    </div></section>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
 
-    <section class="why-section" id="why-us"><div class="container why-grid"><div><div class="eyebrow light">THE ITEN DIFFERENCE</div><h2>A partner you can<br><em>count on.</em></h2><p class="why-intro">Good technology should solve problems, not create more of them. We focus on understanding what you need and recommending a solution that makes sense.</p><a class="btn btn-light" href="#contact">Let's work together <span>→</span></a></div><div class="benefits"><div class="benefit"><span>01</span><div><h3>Solutions that fit</h3><p>Recommendations shaped around your requirements and budget.</p></div></div><div class="benefit"><span>02</span><div><h3>Clear communication</h3><p>Understand the work, the options and the next steps.</p></div></div><div class="benefit"><span>03</span><div><h3>Support you can reach</h3><p>A helpful point of contact when you need technical assistance.</p></div></div><div class="benefit"><span>04</span><div><h3>One technology partner</h3><p>Digital, security and infrastructure services in one place.</p></div></div></div></div></section>
+    <section class="used-banner" id="used">
+      <div><p class="eyebrow light">PRE-OWNED, MORE VALUE</p><h2>Give good technology<br>a second life.</h2><p>Find used laptops, desktops, monitors and IT equipment. Listings shown here are sample items until real seller listings are added.</p><a href="#sell" class="btn white">List your used product →</a></div>
+      <div class="used-stats"><div><b>BUY</b><span>Explore pre-owned devices</span></div><div><b>SELL</b><span>Submit your item details</span></div><div><b>CHECK</b><span>Ask about inspection support</span></div></div>
+    </section>
 
-    <section class="section process-section"><div class="container"><div class="section-heading"><div><div class="eyebrow">HOW WE WORK</div><h2>Simple from start to finish</h2></div><p>A straightforward process that keeps you informed at every step.</p></div><div class="process-grid"><div><span>01</span><h3>Understand</h3><p>We listen to your goals and requirements.</p></div><div><span>02</span><h3>Recommend</h3><p>We explain suitable options and next steps.</p></div><div><span>03</span><h3>Deliver</h3><p>We work on the agreed solution carefully.</p></div><div><span>04</span><h3>Support</h3><p>We help you keep things running smoothly.</p></div></div></div></section>
+    <section class="section services-section" id="services">
+      <div class="section-heading"><div><p class="eyebrow">MORE THAN A STORE</p><h2>IT services you can book</h2><p class="muted">Choose on-site help or online assistance. We will contact you to confirm the request.</p></div></div>
+      <div class="service-grid">
+        <article class="service-card"><div class="service-icon">◉</div><h3>CCTV installation</h3><p>Camera setup, DVR/NVR configuration, remote viewing and maintenance.</p><a href="#booking" data-service="CCTV installation">Book service →</a></article>
+        <article class="service-card"><div class="service-icon">⌘</div><h3>Computer & laptop support</h3><p>Diagnosis, software setup, troubleshooting and upgrade assistance.</p><a href="#booking" data-service="Computer & laptop support">Book service →</a></article>
+        <article class="service-card"><div class="service-icon">⌁</div><h3>Network & Wi-Fi</h3><p>Router configuration, office networking, cabling and connectivity support.</p><a href="#booking" data-service="Network & Wi-Fi">Book service →</a></article>
+        <article class="service-card"><div class="service-icon">▤</div><h3>Printer & office IT</h3><p>Printer installation, sharing, maintenance and office IT setup.</p><a href="#booking" data-service="Printer & office IT">Book service →</a></article>
+        <article class="service-card"><div class="service-icon">◎</div><h3>Online IT support</h3><p>Remote guidance for software, email, device and basic network issues.</p><a href="#booking" data-service="Online IT support">Book online →</a></article>
+        <article class="service-card featured"><div class="service-icon">＋</div><h3>Business IT solutions</h3><p>Discuss a complete technology and security setup for your workplace.</p><a href="#booking" data-service="Business IT solutions">Request consultation →</a></article>
+      </div>
+    </section>
 
-    <section class="contact-section" id="contact"><div class="container contact-grid"><div><div class="eyebrow light">LET'S TALK</div><h2>Have a project<br>in <em>mind?</em></h2><p>Tell us what you need. We'll be happy to discuss a practical IT solution for you.</p><div class="contact-note"><span>✉</span><div><b>Email</b><small>Replace with your official email address</small></div></div><div class="contact-note"><span>⌖</span><div><b>Location</b><small>Bhaktapur, Nepal</small></div></div></div>
-      <form class="contact-form" id="contactForm"><h3>Send us a message</h3><p>Fill in the details and open your email app to send your enquiry.</p><label for="name">Your name</label><input id="name" name="name" required placeholder="Enter your name"><label for="email">Email address</label><input id="email" name="email" type="email" required placeholder="you@example.com"><label for="service">What do you need?</label><select id="service" name="service"><option>Website Development</option><option>CCTV & Security</option><option>Networking Solutions</option><option>Computer & Hardware</option><option>Software & IT Support</option><option>IT Consultancy</option><option>Other</option></select><label for="message">Your message</label><textarea id="message" name="message" rows="4" required placeholder="Tell us a little about your project..."></textarea><button class="btn btn-primary form-submit" type="submit">Prepare email <span>→</span></button><small class="form-hint">Before publishing, update the email address in the website files.</small></form>
-    </div></section>
+    <section class="booking-section" id="booking">
+      <div class="booking-intro"><p class="eyebrow light">TECHNICIAN BOOKING</p><h2>Tell us what you need.</h2><p>Send a service request with your preferred contact details. This starter version opens your email app; it does not yet save bookings to a database.</p><div class="booking-note">✓ Home or office visit requests<br>✓ Online support requests<br>✓ We confirm availability before a visit</div></div>
+      <form class="request-form" id="bookingForm">
+        <h3>Book IT support</h3>
+        <label>Your name<input name="name" required placeholder="Full name"></label>
+        <label>Phone number<input name="phone" required placeholder="+977 98XXXXXXXX"></label>
+        <label>Service type<select name="service" id="bookingService" required><option value="">Choose a service</option><option>CCTV installation</option><option>Computer & laptop support</option><option>Network & Wi-Fi</option><option>Printer & office IT</option><option>Online IT support</option><option>Business IT solutions</option></select></label>
+        <label>Support method<select name="method"><option>On-site visit</option><option>Online / remote support</option></select></label>
+        <label>Location / issue<textarea name="details" rows="3" placeholder="Your area and a short description"></textarea></label>
+        <button class="btn primary full" type="submit">Send booking request →</button><small class="form-help">No payment is collected on this website.</small>
+      </form>
+    </section>
+
+    <section class="section sell-section" id="sell">
+      <div><p class="eyebrow">SELL YOUR USED IT PRODUCT</p><h2>Have a device to sell?</h2><p class="muted">Share the item details and a way to contact you. We can review the listing request and discuss how to publish it.</p></div>
+      <form class="sell-form" id="sellForm"><div class="two-fields"><label>Your name<input name="seller" required placeholder="Full name"></label><label>Phone<input name="phone" required placeholder="98XXXXXXXX"></label></div><label>Product name<input name="product" required placeholder="e.g. Dell laptop, 8GB RAM"></label><div class="two-fields"><label>Condition<select name="condition"><option>Used - good</option><option>Used - like new</option><option>Needs repair</option></select></label><label>Expected price (NPR)<input name="price" placeholder="e.g. 25000"></label></div><label>Details<textarea name="details" rows="3" placeholder="Age, specifications, accessories, known issues..."></textarea></label><button class="btn primary full" type="submit">Submit listing enquiry →</button></form>
+    </section>
+
+    <section class="contact-strip" id="contact"><div><p class="eyebrow light">LET'S CONNECT</p><h2>Need a product or IT solution?</h2><p>Send us your enquiry and our team can follow up.</p></div><a class="btn white" href="#booking">Contact IT Enterprise Nepal →</a></section>
   </main>
-  <footer class="footer"><div class="container footer-main"><a class="brand brand-footer" href="#home"><span class="brand-mark">IT<span>E</span></span><span class="brand-copy"><strong>IT ENTERPRISE</strong><small>NEPAL</small></span></a><p>Reliable IT services and practical technology solutions for Nepal.</p><a href="#home" class="back-top">Back to top ↑</a></div><div class="container footer-bottom"><span>© <span id="year"></span> IT Enterprise Nepal. All rights reserved.</span><span>Designed for ITEN</span></div></footer>
+
+  <footer><div class="footer-main"><a class="brand footer-brand" href="#home"><span class="brand-icon">IT<span>•</span></span><span><b>IT ENTERPRISE</b><small>NEPAL</small></span></a><p>Your marketplace for IT products, used devices and technology support.</p><a href="#home">Back to top ↑</a></div><div class="footer-bottom"><span>© <span id="year"></span> IT Enterprise Nepal. All rights reserved.</span><span>Built for Nepal 🇳🇵</span></div></footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="script.js"></script>
 </body>
 </html>
